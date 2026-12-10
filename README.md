@@ -1,16 +1,5 @@
 # HiddenRoom
 
-## Desarrollo local
-
-La aplicación usa Express, SQLite y rutas API, por lo que debe ejecutarse con Node.js:
-
-```sh
-npm install
-npm start
-```
-
-Después abre `http://localhost:3000`.
-
 ## GitHub Pages
 
 GitHub Pages solo sirve archivos estáticos y no ejecuta el servidor Node.js ni SQLite.
