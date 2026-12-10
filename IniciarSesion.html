@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Iniciar sesión | HiddenRoom</title>
+	<link rel="stylesheet" href="style.css">
+	<script src="iniciar-sesion.js" defer></script>
+</head>
+<body>
+	<header class="site-header">
+		<a class="site-logo" href="index.html">HiddenRoom</a>
+		<nav class="site-nav" aria-label="Navegación principal">
+			<a href="index.html">Inicio</a>
+			<a href="Explorar.html">Explorar</a>
+			<a href="Crear.html">Crear mapa</a>
+		</nav>
+	</header>
+	<main class="page-shell login-shell">
+		<h1 class="page-title">Iniciar sesión</h1>
+		<p class="page-intro">Accede con tu nickname o correo y tu contraseña.</p>
+		<form class="login-form" id="login-form" method="get" action="">
+			<label class="login-form__field" for="identifier">
+				Nickname o correo electrónico
+				<input id="identifier" name="identifier" type="text" autocomplete="username" required aria-describedby="identifier-error">
+				<span class="login-form__error" id="identifier-error" aria-live="polite"></span>
+			</label>
+
+			<label class="login-form__field" for="password">
+				Contraseña
+				<input id="password" name="password" type="password" autocomplete="current-password" required aria-describedby="password-error">
+				<span class="login-form__error" id="password-error" aria-live="polite"></span>
+			</label>
+
+			<button class="login-form__submit" type="submit">Iniciar sesión</button>
+			<p class="login-form__status" id="form-status" role="status" aria-live="polite"></p>
+		</form>
+		<p class="page-intro">¿Todavía no tienes cuenta? <a href="CrearCuenta.html">Crear cuenta</a>.</p>
+		<a class="login-back-link" href="index.html">Volver al inicio</a>
+	</main>
+	<footer class="site-footer">
+		<a href="Procedencia.html">Procedencia y licencias de imágenes</a>
+	</footer>
+</body>
+</html>

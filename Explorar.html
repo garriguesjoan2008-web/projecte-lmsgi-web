@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Mapas | HiddenRoom</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+	<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "WebPage",
+			"name": "Mapas | HiddenRoom",
+			"image": [
+				{
+					"@type": "ImageObject",
+					"contentUrl": "img/423057428802e7d09a0c6db79f67bb2b_4609559819275146836.jpg",
+					"name": "Teyvat",
+					"description": "Personajes de Genshin Impact en el mundo de Teyvat."
+				},
+				{
+					"@type": "ImageObject",
+					"contentUrl": "img/TK.webp",
+					"name": "Hallownest",
+					"description": "Caballerito de Hollow Knight con máscara blanca y capa azul."
+				},
+				{
+					"@type": "ImageObject",
+					"contentUrl": "img/images.jfif",
+					"name": "El Inframundo",
+					"description": "Personaje de Hades en el Inframundo."
+				}
+			]
+		}
+	</script>
+</head>
+<body>
+	<header class="site-header">
+		<a class="site-logo" href="index.html">HiddenRoom</a>
+		<nav class="site-nav" aria-label="Navegación principal">
+			<a href="index.html">Inicio</a>
+			<a href="Explorar.html" aria-current="page">Explorar</a>
+			<a href="Crear.html">Crear mapa</a>
+		</nav>
+	</header>
+	<main class="page-shell">
+		<h1 class="page-title">Elige tu mundo</h1>
+		<img class="page-title__underline" src="img/elementos-diseno-remolino-vintage_53876-80314.avif" alt="" aria-hidden="true">
+		<section class="map-filters" aria-label="Buscar y filtrar mapas">
+			<div class="map-filter-controls">
+				<details class="map-search-menu">
+					<summary class="map-search-toggle" aria-label="Abrir buscador de mapas" title="Buscar mapas">
+						<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+							<circle cx="10.8" cy="10.8" r="6.8"></circle>
+							<path d="m16 16 5 5"></path>
+						</svg>
+					</summary>
+					<label class="map-search">
+						<span>Buscar por nombre, videojuego o etiqueta</span>
+						<input type="search" data-map-search placeholder="Nombre, videojuego o etiqueta" autocomplete="off">
+					</label>
+				</details>
+				<div class="tag-filter-menu">
+					<button class="tag-filter__toggle" type="button" data-tag-toggle aria-expanded="false" aria-controls="map-tag-options">
+						Filtrar por etiquetas <span data-tag-count></span>
+					</button>
+					<div class="tag-filter__options" id="map-tag-options" data-tag-filters></div>
+				</div>
+			</div>
+			<p class="map-filter-status" data-map-filter-status aria-live="polite"></p>
+			<p class="map-filter-empty" data-map-filter-empty hidden>No hay mapas que coincidan con la búsqueda y las etiquetas seleccionadas.</p>
+		</section>
+		<section class="popular-maps" aria-labelledby="popular-maps-title">
+			<h2 class="popular-maps__title" id="popular-maps-title">Mapas con más visitas</h2>
+			<div class="catalog-grid" data-popular-maps aria-label="Mapas ordenados por visitas"></div>
+		</section>
+		<section class="all-maps" aria-labelledby="all-maps-title">
+			<h2 class="popular-maps__title" id="all-maps-title">Todos los mapas</h2>
+			<div class="catalog-grid" aria-label="Mapas por videojuego">
+				<article class="map-card map-card--featured" id="genshin" tabindex="-1" data-tags="Action RPG,Mundo abierto">
+					<img class="map-card__image" src="img/423057428802e7d09a0c6db79f67bb2b_4609559819275146836.jpg" srcset="img/423057428802e7d09a0c6db79f67bb2b_4609559819275146836-240.jpg 240w, img/423057428802e7d09a0c6db79f67bb2b_4609559819275146836-320.jpg 320w, img/423057428802e7d09a0c6db79f67bb2b_4609559819275146836-400.jpg 400w, img/423057428802e7d09a0c6db79f67bb2b_4609559819275146836-640.jpg 640w, img/423057428802e7d09a0c6db79f67bb2b_4609559819275146836-960.jpg 960w, img/423057428802e7d09a0c6db79f67bb2b_4609559819275146836.jpg 1110w" sizes="(max-width: 520px) calc(100vw - 40px), (max-width: 900px) calc((100vw - 66px) / 2), 348px" width="1110" height="1065" alt="Personajes de Genshin Impact en el mundo de Teyvat" loading="lazy" decoding="async">
+					<div class="map-card__body">
+						<p class="map-card__type">MAPA · GENSHIN IMPACT</p>
+						<h2>Teyvat</h2>
+						<p>Explora las regiones, costas y caminos de Teyvat en una vista general.</p>
+						<ul class="map-card__tags" data-card-tags aria-label="Etiquetas del mapa"></ul>
+						<p class="map-card__visits" data-map-visits="genshin">0 visitas</p>
+						<a class="text-link" href="Teyvat.html">Abrir mapa de Teyvat <span aria-hidden="true">&#8594;</span></a>
+					</div>
+				</article>
+				<article class="map-card map-card--featured" id="hollow-knight" tabindex="-1" data-tags="Metroidvania,Acción,Aventura de acción">
+					<img class="map-card__image" src="img/TK.webp" srcset="img/TK-240.jpg 240w, img/TK-320.jpg 320w, img/TK-400.jpg 400w, img/TK-640.jpg 640w, img/TK.webp 964w" sizes="(max-width: 520px) calc(100vw - 40px), (max-width: 900px) calc((100vw - 66px) / 2), 348px" width="964" height="972" alt="Caballerito de Hollow Knight con máscara blanca y capa azul" loading="lazy" decoding="async">
+					<div class="map-card__body">
+						<p class="map-card__type">MAPA COMPLETO · HOLLOW KNIGHT</p>
+						<h2>Hallownest</h2>
+						<p>Explora en una sola página el Lago Azul, Sendero Verde, Cruces Olvidados y otros rincones del reino.</p>
+						<ul class="map-card__tags" data-card-tags aria-label="Etiquetas del mapa"></ul>
+						<p class="map-card__visits" data-map-visits="hollow-knight">0 visitas</p>
+						<a class="text-link" href="LagoAzul.html">Abrir mapa completo <span aria-hidden="true">&#8594;</span></a>
+					</div>
+				</article>
+				<article class="map-card map-card--featured" id="hades" tabindex="-1" data-tags="Roguelike de acción,Acción">
+					<img class="map-card__image" src="img/images.jfif" srcset="img/images-240.jpg 240w, img/images-320.jpg 320w, img/images-400.jpg 400w, img/images.jfif 554w" sizes="(max-width: 520px) calc(100vw - 40px), (max-width: 900px) calc((100vw - 66px) / 2), 348px" width="554" height="554" alt="Personaje de Hades en el Inframundo" loading="lazy" decoding="async">
+					<div class="map-card__body">
+						<p class="map-card__type">MAPA · HADES</p>
+						<h2>El Inframundo</h2>
+						<p>Descubre las regiones que Zagreus atraviesa en su intento de escapar.</p>
+						<ul class="map-card__tags" data-card-tags aria-label="Etiquetas del mapa"></ul>
+						<p class="map-card__visits" data-map-visits="hades">0 visitas</p>
+						<a class="text-link" href="Hades.html">Abrir mapa de Hades <span aria-hidden="true">&#8594;</span></a>
+					</div>
+				</article>
+			</div>
+		</section>
+	</main>
+	<footer class="site-footer">
+		<a href="Procedencia.html">Procedencia y licencias de imágenes</a>
+	</footer>
+	<script src="visitas.js"></script>
+</body>
+</html>

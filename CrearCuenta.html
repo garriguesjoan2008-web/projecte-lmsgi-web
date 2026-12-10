@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Crear cuenta | HiddenRoom</title>
+	<link rel="stylesheet" href="style.css">
+	<script src="crear-cuenta.js" defer></script>
+</head>
+<body>
+	<header class="site-header">
+		<a class="site-logo" href="index.html">HiddenRoom</a>
+		<nav class="site-nav" aria-label="Navegación principal">
+			<a href="index.html">Inicio</a>
+			<a href="Explorar.html">Explorar</a>
+			<a href="Crear.html">Crear mapa</a>
+		</nav>
+	</header>
+	<main class="page-shell login-shell">
+		<h1 class="page-title">Crear cuenta</h1>
+		<p class="page-intro">Completa tus datos para crear tu cuenta.</p>
+		<form class="login-form" id="create-account-form" method="get" action="">
+			<label class="login-form__field" for="nickname">
+				Nickname
+				<input id="nickname" name="nickname" type="text" autocomplete="nickname" maxlength="16" required aria-describedby="nickname-hint nickname-error nickname-availability">
+				<span class="login-form__hint" id="nickname-hint">Elige un nombre para mostrar. No se distingue entre mayúsculas y minúsculas.</span>
+				<span class="login-form__error" id="nickname-error" aria-live="polite"></span>
+				<span class="login-form__status" id="nickname-availability" role="status" aria-live="polite"></span>
+			</label>
+
+			<label class="login-form__field" for="email">
+				Email
+				<input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-hint email-error">
+				<span class="login-form__hint" id="email-hint">Introduce una dirección de correo válida.</span>
+				<span class="login-form__error" id="email-error" aria-live="polite"></span>
+			</label>
+
+			<fieldset class="login-form__field login-form__phone-field" aria-describedby="phone-error">
+				<legend>Teléfono</legend>
+				<div class="login-form__phone-controls">
+					<label class="login-form__phone-part" for="phone-country">País / prefijo
+						<select id="phone-country" name="phone-country" autocomplete="tel-country-code" required aria-describedby="phone-error">
+							<option value="">Selecciona un país</option>
+						</select>
+					</label>
+					<label class="login-form__phone-part" for="phone-number">Número
+						<input id="phone-number" name="phone-number" type="tel" autocomplete="tel-national" inputmode="tel" maxlength="24" placeholder="Número sin prefijo" required aria-describedby="phone-error">
+					</label>
+				</div>
+				<input id="phone" name="phone" type="hidden">
+				<span class="login-form__error" id="phone-error" aria-live="polite"></span>
+			</fieldset>
+
+			<fieldset class="login-form__field login-form__date-field" aria-describedby="birthdate-hint birthdate-error">
+				<legend>Fecha de nacimiento</legend>
+				<div class="login-form__date-selects">
+					<label class="login-form__date-part" for="birthdate-day">Día
+						<select id="birthdate-day" name="birthdate-day" autocomplete="bday-day" required aria-describedby="birthdate-hint birthdate-error">
+							<option value="">Día</option>
+						</select>
+					</label>
+					<label class="login-form__date-part" for="birthdate-month">Mes
+						<select id="birthdate-month" name="birthdate-month" autocomplete="bday-month" required aria-describedby="birthdate-hint birthdate-error">
+							<option value="">Mes</option>
+						</select>
+					</label>
+					<label class="login-form__date-part" for="birthdate-year">Año
+						<select id="birthdate-year" name="birthdate-year" autocomplete="bday-year" required aria-describedby="birthdate-hint birthdate-error">
+							<option value="">Año</option>
+						</select>
+					</label>
+				</div>
+				<input id="birthdate" name="birthdate" type="hidden">
+				<span class="login-form__hint" id="birthdate-hint">Debes tener al menos 18 años.</span>
+				<span class="login-form__error" id="birthdate-error" aria-live="polite"></span>
+			</fieldset>
+
+			<label class="login-form__field" for="password">
+				Contraseña
+				<input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required aria-describedby="password-hint password-error">
+				<span class="login-form__hint" id="password-hint">Debe tener al menos 8 caracteres.</span>
+				<span class="login-form__error" id="password-error" aria-live="polite"></span>
+			</label>
+
+			<label class="login-form__field" for="confirm-password">
+				Confirmar contraseña
+				<input id="confirm-password" name="confirm-password" type="password" autocomplete="new-password" minlength="8" required aria-describedby="confirm-password-hint confirm-password-error">
+				<span class="login-form__hint" id="confirm-password-hint">Escribe de nuevo la contraseña.</span>
+				<span class="login-form__error" id="confirm-password-error" aria-live="polite"></span>
+			</label>
+
+			<button class="login-form__submit" type="submit">Crear cuenta</button>
+			<p class="login-form__status" id="form-status" role="status" aria-live="polite"></p>
+		</form>
+		<p class="page-intro">¿Ya tienes cuenta? <a href="IniciarSesion.html">Iniciar sesión</a>.</p>
+		<p class="page-intro">La disponibilidad del nickname se comprueba en el servidor antes de crear la cuenta.</p>
+		<a class="login-back-link" href="index.html">Volver al inicio</a>
+	</main>
+	<footer class="site-footer">
+		<a href="Procedencia.html">Procedencia y licencias de imágenes</a>
+	</footer>
+</body>
+</html>
